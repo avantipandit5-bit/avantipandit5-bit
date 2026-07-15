@@ -120,7 +120,7 @@ Shipped AI chatbot on Azure QnA — 40% ticket cut, 65% faster resolution across
 
 AI · Fintech · Enterprise Software · Supply Chain Tech
 
-📍 Boston · NYC · SF · Seattle · STEM OPT eligible
+📍  NYC · SF · Seattle · STEM OPT eligible
 
 ---
 
