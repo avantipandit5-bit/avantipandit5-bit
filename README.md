@@ -98,7 +98,7 @@ Before this, **2 years at Schneider Electric** taught me what most early-career 
 ## 💼 Experience Highlights
 
 **Aspiring Product Managers Club @ Northeastern** — *Head of Communications & Conference Lead* *(Sep 2025 – Present)*
-Shipped Product Conference 2026 — 500+ attendees, 3 tracks, 28 speakers from Google, TikTok, DoorDash, Amazon, eBay.
+Shipped Product Conference 2026 — 250+ attendees, 3 tracks, 28 speakers from Google, TikTok, DoorDash, Amazon, eBay.
 
 **Schneider Electric** — *Supply Chain Application Analyst · Product Owner* *(Sep 2023 – Aug 2024)*
 Shipped AI chatbot on Azure QnA — 40% ticket cut, 65% faster resolution across 14 plants. Zero-downtime AWS migration. Workflow catalog for 1,400+ users across 3 continents.
