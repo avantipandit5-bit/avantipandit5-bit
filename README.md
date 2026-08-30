@@ -8,7 +8,7 @@ Led Product Conference 2026 — 250+ attendees, 28 speakers from Google, TikTok,
 MS Engineering Management, Northeastern '26.
 
 📫 avanti.pandit5@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/avanti-pandit05/) · [Portfolio](https://avantipandit5-bit.github.io/portfolio/)
+🔗 [LinkedIn](https://www.linkedin.com/in/avanti-pandit05/) · [Portfolio](https://avanti-pandit.lovable.app)
 
 ---
 
